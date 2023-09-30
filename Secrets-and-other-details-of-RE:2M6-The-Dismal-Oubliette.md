@@ -20,7 +20,7 @@ This is just the small image diagram "conceptual map" i did :
 ## Secrets and how to find them based in the number (14 total, make sure you count them, if any issue on the map contact me for checking it and fixing if necessary):
 
 ### --- In this line you are in the start of the map---
-1. C1.2 and C1.3 has a small breakable gas area, and this will have secret shootable button to lead to the next.
+1. C1.2 and C1.3 has a small breakable glass area, and this will have secret shootable button to lead to the next.
 2. C1.3 has a small microclimb, the door should be opened with the previous shootable button.
 3. C1.4 area after using a hook and finding a power up (PU is the secret).
 4. C1.5 has the good old classic waterfall secret.
