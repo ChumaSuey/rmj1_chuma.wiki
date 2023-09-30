@@ -41,7 +41,7 @@ This is just the small image diagram "conceptual map" i did :
 
 
 ## The trigger_changemusic locations
-1. Added by myself in the final stage, in C1.1 go for the left corner of the map (i added it since you can change the music in the selected part of the maps minus the original one... if it's of any use it's there.
+1. Added by myself in the final stages of the making of the map: in C1.1 (right at the start) go for the left corner of the map diagonally (i added it since you can change the music in the selected part of the maps minus the original one... if it's of any use it's there.
 2. Transition from C1.5 to R1 (The oubliette entrance).
 3. Transition through portal from R1 to Iron Lung.
 4. Transition through portal from Iron Lung to R1.
